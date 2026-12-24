@@ -7,28 +7,28 @@
       "ativo": true,
       "role": "dds",
       "distrito": "Namacurra",
-      "validade": "2026-12-21"  
+      "validade": "2026-12-20"  
     },
     "Gmandio": {
       "nome": "Gerson Mucapera"
       "ativo": true,
       "role": "dds",
       "distrito": "Namacurra",
-      "validade": "2026-12-21" 
+      "validade": "2026-12-20" 
     },
     "Fjaime": {
       "nome": "Faizal Jaime"
       "ativo": true,
       "role": "ama",
       "distrito": "Namacurra",
-      "validade": "2026-12-21" 
+      "validade": "2027-03-20" 
     },
     "Mcolher": {
       "nome": "Moyara Colher"
       "ativo": true,
       "role": "sa",
       "distrito": "Namacurra",
-      "validade": "2026-12-21" 
+      "validade": "2027-03-20" 
     }
   }
 }
